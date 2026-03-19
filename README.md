@@ -13,7 +13,7 @@ How to view:
 
 Notes:
 
-- Phone: +265 882 201 546
+
 - Request Service form shows a local confirmation (no backend included).
 
 Server (optional) — receive form requests and email the business:
@@ -44,3 +44,6 @@ New pages:
 
 Update the nav: the main site links to `sell-buy.html` for Sell/Buy.
 # Electrical-Service-Website-
+**last update 2025**
+
+##last update 2025
